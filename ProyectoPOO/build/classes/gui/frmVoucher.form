@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3"/>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                  <Group type="102" attributes="0">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Component id="jLabel2" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblvoucher" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblcliente" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="lbldoucmento" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblpaquete" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="lbldestino" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblsalida" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblretorno" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblaultos" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel3" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="lblmenores" alignment="0" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="1" max="-2" attributes="0">
+                          <Component id="txtreserva" alignment="0" pref="174" max="32767" attributes="0"/>
+                          <Component id="txtcliente" alignment="0" max="32767" attributes="0"/>
+                          <Component id="txtdocumento" alignment="0" max="32767" attributes="0"/>
+                          <Component id="txtpaquete" alignment="0" max="32767" attributes="0"/>
+                          <Component id="txtdestino" alignment="0" max="32767" attributes="0"/>
+                          <Component id="txtsalida" alignment="0" max="32767" attributes="0"/>
+                          <Component id="txtretorno" alignment="0" max="32767" attributes="0"/>
+                          <Component id="txtadulto" alignment="0" max="32767" attributes="0"/>
+                          <Component id="txtmenores" max="32767" attributes="0"/>
+                          <Component id="txtvoucher" max="32767" attributes="0"/>
+                      </Group>
+                  </Group>
+                  <Group type="102" alignment="1" attributes="0">
+                      <Group type="103" groupAlignment="1" attributes="0">
+                          <Component id="jScrollPane1" alignment="0" pref="310" max="32767" attributes="0"/>
+                          <Group type="102" alignment="1" attributes="0">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="lblmetodo" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="lblmonto" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="lblmontopagado" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="lblestado" alignment="0" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                              <EmptySpace max="32767" attributes="0"/>
+                              <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                                  <Component id="txtmetodo" max="32767" attributes="0"/>
+                                  <Component id="txtmonto" max="32767" attributes="0"/>
+                                  <Component id="txtmontopagso" max="32767" attributes="0"/>
+                                  <Component id="txtestado" pref="171" max="32767" attributes="0"/>
+                              </Group>
+                          </Group>
+                      </Group>
+                      <EmptySpace pref="24" max="32767" attributes="0"/>
+                  </Group>
+              </Group>
+              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+          </Group>
+          <Group type="102" attributes="0">
+              <EmptySpace min="-2" pref="45" max="-2" attributes="0"/>
+              <Component id="btnimprimir" min="-2" max="-2" attributes="0"/>
+              <EmptySpace max="32767" attributes="0"/>
+              <Component id="btncerrar" min="-2" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="53" max="-2" attributes="0"/>
+          </Group>
+          <Group type="102" alignment="1" attributes="0">
+              <EmptySpace max="32767" attributes="0"/>
+              <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="101" max="-2" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace max="-2" attributes="0"/>
+              <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="lblvoucher" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtvoucher" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="txtreserva" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="jLabel2" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="txtcliente" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="lblcliente" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="lbldoucmento" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtdocumento" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="lblpaquete" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtpaquete" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="lbldestino" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtdestino" alignment="0" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="lblsalida" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtsalida" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="lblretorno" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtretorno" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="lblaultos" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtadulto" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="lblmenores" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtmenores" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <Component id="jLabel3" min="-2" max="-2" attributes="0"/>
+              <EmptySpace max="-2" attributes="0"/>
+              <Component id="jScrollPane1" min="-2" max="-2" attributes="0"/>
+              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="lblmetodo" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtmetodo" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="lblmonto" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtmonto" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="lblmontopagado" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtmontopagso" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="lblestado" min="-2" max="-2" attributes="0"/>
+                  <Component id="txtestado" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="btnimprimir" alignment="3" min="-2" max="-2" attributes="0"/>
+                  <Component id="btncerrar" alignment="3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace pref="15" max="32767" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="jLabel1">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Voucher de reserva turistica"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel2">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="N&#xba; de reserva"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtreserva">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblvoucher">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="N&#xba; voucher"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtvoucher">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblcliente">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Cliente"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtcliente">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbldoucmento">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Documento"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtdocumento">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblpaquete">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Paquete"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtpaquete">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbldestino">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Destino"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtdestino">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblsalida">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Fecha de Salida"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtsalida">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblretorno">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Fecha de retorno"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtretorno">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblaultos">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Adultos"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtadulto">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblmenores">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Menores"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtmenores">
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel3">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="SERVICIOS INCLUIDOS"/>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="jScrollPane1">
+      <AuxValues>
+        <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+      </AuxValues>
+
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="jTextArea1">
+          <Properties>
+            <Property name="columns" type="int" value="20"/>
+            <Property name="rows" type="int" value="5"/>
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lblmetodo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Metodo de pago"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtmetodo">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblmonto">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Monto total"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtmonto">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblmontopagado">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Monto pagado"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtmontopagso">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblestado">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Estado"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtestado">
+    </Component>
+    <Component class="javax.swing.JButton" name="btnimprimir">
+      <Properties>
+        <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+          <Image iconType="3" name="/imagenes/imprimir.png"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Imprimir"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnimprimirActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btncerrar">
+      <Properties>
+        <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+          <Image iconType="3" name="/imagenes/2-removebg-preview.png"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Cerrar"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btncerrarActionPerformed"/>
+      </Events>
+    </Component>
+  </SubComponents>
+</Form>

@@ -1,0 +1,372 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
+ */
+package gui;
+
+import clases.PaquetesTuristicos;
+import clases.ServiciosIncluidos;
+import gestion.GestionServiciosIncluidos;
+import gui.frmItinerario;
+import javax.swing.JOptionPane;
+import javax.swing.table.DefaultTableModel;
+
+/**
+ *
+ * @author Mili
+ */
+public class frmServicios extends javax.swing.JFrame {
+    
+    private frmPaquete formularioPaquete;
+    GestionServiciosIncluidos gestion = new GestionServiciosIncluidos();
+    private PaquetesTuristicos paquete;
+    /**
+     * Creates new form frmServicios
+     */
+    public frmServicios(PaquetesTuristicos paquete, frmPaquete formularioPaquete) {
+    initComponents();
+
+    this.paquete = paquete;
+    this.formularioPaquete = formularioPaquete;
+
+    setLocationRelativeTo(null);
+    registrarEventos();
+    cargarTabla();
+    limpiarCampos();
+}
+    
+    private void registrarEventos(){
+
+    btnnuevo.addActionListener(evt -> btnNuevoActionPerformed(evt));
+    btnguardar.addActionListener(evt -> btnGuardarActionPerformed(evt));
+    btnmodificar.addActionListener(evt -> btnModificarActionPerformed(evt));
+    btneliminar.addActionListener(evt -> btnEliminarActionPerformed(evt));
+    btnSalir.addActionListener(evt -> btnSalirActionPerformed(evt));
+    jtable.getSelectionModel().addListSelectionListener(e -> cargarSeleccion());
+
+}
+    private void limpiarCampos(){
+
+    cboTipo.setSelectedIndex(0);
+    txtDescripcion.setText("");
+
+}
+    
+    private boolean validarCampos(){
+
+    if(cboTipo.getSelectedIndex()==0){
+
+        JOptionPane.showMessageDialog(this,
+                "Seleccione un tipo de servicio");
+        return false;
+    }
+
+    if(txtDescripcion.getText().trim().isEmpty()){
+
+        JOptionPane.showMessageDialog(this,
+                "Ingrese una descripción");
+        return false;
+    }
+
+    return true;
+}
+    private ServiciosIncluidos construirServicioDesdeFormulario(){
+
+    String tipo = cboTipo.getSelectedItem().toString();
+    String descripcion = txtDescripcion.getText();
+
+    return new ServiciosIncluidos(descripcion, tipo);
+
+}
+    private void cargarSeleccion(){
+
+    int fila = jtable.getSelectedRow();
+
+    if(fila >= 0){
+
+        cboTipo.setSelectedItem(
+                jtable.getValueAt(fila, 0).toString());
+
+        txtDescripcion.setText(
+                jtable.getValueAt(fila, 1).toString());
+
+    }
+
+}
+    private void btnModificarActionPerformed(java.awt.event.ActionEvent evt) {
+
+    int fila = jtable.getSelectedRow();
+
+    if(fila == -1){
+
+        JOptionPane.showMessageDialog(this,
+                "Seleccione un servicio de la tabla");
+        return;
+
+    }
+
+    ServiciosIncluidos servicio =
+            construirServicioDesdeFormulario();
+
+    if(paquete.modificarServicio(fila, servicio)){
+
+        JOptionPane.showMessageDialog(this,
+                "Servicio modificado");
+
+        cargarTabla();
+        limpiarCampos();
+
+    }
+
+}
+    
+    private void btnEliminarActionPerformed(java.awt.event.ActionEvent evt) {
+
+    int fila = jtable.getSelectedRow();
+
+    if(fila == -1){
+
+        JOptionPane.showMessageDialog(this,
+                "Seleccione un servicio de la tabla");
+        return;
+
+    }
+
+    if(paquete.eliminarServicio(fila)){
+
+        JOptionPane.showMessageDialog(this,
+                "Servicio eliminado");
+
+        cargarTabla();
+        limpiarCampos();
+
+    }
+
+}
+    private void btnNuevoActionPerformed(java.awt.event.ActionEvent evt){
+
+    limpiarCampos();
+
+}
+   private void btnGuardarActionPerformed(java.awt.event.ActionEvent evt){
+    if(!validarCampos()){
+        return;
+    }
+    ServiciosIncluidos servicio =
+            construirServicioDesdeFormulario();
+    if(paquete.insertarServicio(servicio)){
+
+    JOptionPane.showMessageDialog(this,
+            "Servicio registrado");
+
+    cargarTabla();
+    limpiarCampos();
+
+        }else{
+
+    JOptionPane.showMessageDialog(this,
+            "No hay espacio");
+
+}
+    }
+
+
+
+    private void cargarTabla(){
+
+    DefaultTableModel modelo = new DefaultTableModel();
+
+    modelo.addColumn("Tipo");
+    modelo.addColumn("Descripción");
+
+    ServiciosIncluidos[] servicios = paquete.getServicios();
+
+    for(int i=0; i<paquete.getContadorServicios(); i++){
+
+        modelo.addRow(new Object[]{
+            servicios[i].getTipoServicio(),
+            servicios[i].getDescripcion()
+        });
+
+    }
+
+    jtable.setModel(modelo);
+
+}
+    private void btnSalirActionPerformed(java.awt.event.ActionEvent evt){
+
+    dispose();
+
+}
+
+    /**
+     * This method is called from within the constructor to initialize the form.
+     * WARNING: Do NOT modify this code. The content of this method is always
+     * regenerated by the Form Editor.
+     */
+    @SuppressWarnings("unchecked")
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    private void initComponents() {
+
+        jLabel1 = new javax.swing.JLabel();
+        lblservicio = new javax.swing.JLabel();
+        cboTipo = new javax.swing.JComboBox<>();
+        lbldescripcion = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        txtDescripcion = new javax.swing.JTextArea();
+        btnnuevo = new javax.swing.JButton();
+        btnguardar = new javax.swing.JButton();
+        btnmodificar = new javax.swing.JButton();
+        btneliminar = new javax.swing.JButton();
+        btnSalir = new javax.swing.JButton();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        jtable = new javax.swing.JTable();
+        btnfinalizar = new javax.swing.JButton();
+
+        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+
+        jLabel1.setText("Servicios Incluidos en el Paquete");
+
+        lblservicio.setText("Tipo de servicio");
+
+        cboTipo.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Seleccione...", "Vuelo", "Hotel", "Traslado", "Alimentación", "Tour Guiado", "Seguro de Viaje", "Entrada Turística", "Otro" }));
+
+        lbldescripcion.setText("Descripcion");
+
+        txtDescripcion.setColumns(20);
+        txtDescripcion.setRows(5);
+        jScrollPane1.setViewportView(txtDescripcion);
+
+        btnnuevo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/nuevo.png"))); // NOI18N
+        btnnuevo.setText("Nuevo");
+
+        btnguardar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/guardar.png"))); // NOI18N
+        btnguardar.setText("Guardar");
+
+        btnmodificar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/modificar.png"))); // NOI18N
+        btnmodificar.setText("Modificar");
+
+        btneliminar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/delete_remove.png"))); // NOI18N
+        btneliminar.setText("Eliminar");
+
+        btnSalir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/salirrr.png"))); // NOI18N
+        btnSalir.setText("Salir");
+
+        jtable.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+                {},
+                {},
+                {},
+                {}
+            },
+            new String [] {
+
+            }
+        ));
+        jScrollPane2.setViewportView(jtable);
+
+        btnfinalizar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/continuar.png"))); // NOI18N
+        btnfinalizar.setText("Continuar");
+        btnfinalizar.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnfinalizarActionPerformed(evt);
+            }
+        });
+
+        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
+        getContentPane().setLayout(layout);
+        layout.setHorizontalGroup(
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(layout.createSequentialGroup()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(101, 101, 101)
+                        .addComponent(jLabel1))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(13, 13, 13)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(lblservicio)
+                            .addComponent(lbldescripcion))
+                        .addGap(18, 18, 18)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(cboTipo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(17, 17, 17)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                            .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 390, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addGroup(layout.createSequentialGroup()
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                                    .addComponent(btneliminar, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(btnnuevo, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                                .addGap(27, 27, 27)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                    .addComponent(btnguardar, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(btnSalir, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                                .addGap(24, 24, 24)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                                    .addComponent(btnmodificar)
+                                    .addComponent(btnfinalizar))
+                                .addGap(8, 8, 8)))))
+                .addContainerGap(12, Short.MAX_VALUE))
+        );
+        layout.setVerticalGroup(
+            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel1)
+                .addGap(18, 18, 18)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblservicio)
+                    .addComponent(cboTipo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(18, 18, 18)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(lbldescripcion)
+                    .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(18, 18, 18)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnnuevo)
+                    .addComponent(btnguardar)
+                    .addComponent(btnmodificar))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btneliminar)
+                    .addComponent(btnSalir)
+                    .addComponent(btnfinalizar))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 18, Short.MAX_VALUE)
+                .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 202, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
+        );
+
+        pack();
+    }// </editor-fold>//GEN-END:initComponents
+
+    private void btnfinalizarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnfinalizarActionPerformed
+
+    frmItinerario f = new frmItinerario(paquete, formularioPaquete);
+    f.setVisible(true);
+    dispose();
+    }//GEN-LAST:event_btnfinalizarActionPerformed
+
+    /**
+     * @param args the command line arguments
+     */
+    
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btnSalir;
+    private javax.swing.JButton btneliminar;
+    private javax.swing.JButton btnfinalizar;
+    private javax.swing.JButton btnguardar;
+    private javax.swing.JButton btnmodificar;
+    private javax.swing.JButton btnnuevo;
+    private javax.swing.JComboBox<String> cboTipo;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JScrollPane jScrollPane2;
+    private javax.swing.JTable jtable;
+    private javax.swing.JLabel lbldescripcion;
+    private javax.swing.JLabel lblservicio;
+    private javax.swing.JTextArea txtDescripcion;
+    // End of variables declaration//GEN-END:variables
+}
